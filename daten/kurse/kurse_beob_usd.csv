@@ -31996,6 +31996,7 @@ date,asset,close,open,high,low,status
 2026-11-24,L8I3,115,,,,final
 2026-11-25,L8I3,115.01,,,,final
 2026-11-26,L8I3,115.02,,,,final
+2026-11-27,L8I3,115.01,115.04,115.08,115,final
 2025-10-21,PRAR,18.209,,,,final
 2025-10-22,PRAR,18.2,,,,final
 2025-10-23,PRAR,18.17,,,,final
@@ -32276,6 +32277,7 @@ date,asset,close,open,high,low,status
 2026-11-24,PRAR,17.764,,,,final
 2026-11-25,PRAR,17.784,,,,final
 2026-11-26,PRAR,17.768,,,,final
+2026-11-27,PRAR,17.73,17.76,17.79,17.73,final
 2025-10-17,IUST,220.25,,,,final
 2025-10-20,IUST,220.12,,,,final
 2025-10-21,IUST,221.69,,,,final
@@ -32556,6 +32558,7 @@ date,asset,close,open,high,low,status
 2026-11-24,IUST,231.48,,,,final
 2026-11-25,IUST,232.35,,,,final
 2026-11-26,IUST,231.55,,,,final
+2026-11-27,IUST,230.1,231.7,232.1,230.1,final
 2025-10-17,VGWD,65.072,,,,final
 2025-10-20,VGWD,65.842,,,,final
 2025-10-21,VGWD,66.027,,,,final
@@ -33116,6 +33119,7 @@ date,asset,close,open,high,low,status
 2026-11-24,XMLC,18.618,,,,final
 2026-11-25,XMLC,18.58,,,,final
 2026-11-26,XMLC,18.95,,,,final
+2026-11-27,XMLC,19.16,19.09,19.23,19.05,final
 2025-10-17,V9N,16.462,,,,final
 2025-10-20,V9N,17.08,,,,final
 2025-10-21,V9N,16.972,,,,final
@@ -33396,6 +33400,7 @@ date,asset,close,open,high,low,status
 2026-11-24,V9N,18.724,,,,final
 2026-11-25,V9N,18.4,,,,final
 2026-11-26,V9N,18.98,,,,final
+2026-11-27,V9N,19.18,19.30,19.45,19.04,final
 2025-10-17,ETLX,84.19,,,,final
 2025-10-20,ETLX,86.76,,,,final
 2025-10-21,ETLX,77.29,,,,final
@@ -33676,6 +33681,7 @@ date,asset,close,open,high,low,status
 2026-11-24,ETLX,82.68,,,,final
 2026-11-25,ETLX,80.3,,,,final
 2026-11-26,ETLX,86.17,,,,final
+2026-11-27,ETLX,90.33,91.05,91.4,89.14,final
 2025-10-21,SXRV,1240.2,,,,final
 2025-10-22,SXRV,1227,,,,final
 2025-10-23,SXRV,1236.2,,,,final
