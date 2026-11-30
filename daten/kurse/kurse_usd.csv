@@ -2520,7 +2520,8 @@ date,asset,close,open,high,low,status
 2026-11-25,BTC,60378,,,,final
 2026-11-26,BTC,60495,,,,final
 2026-11-27,BTC,59866,,,,final
-2026-11-28,BTC,59538,,,,zwischenstand
+2026-11-28,BTC,59321,,,,final
+2026-11-29,BTC,58388,,,,zwischenstand
 2020-01-01,DOGE,0.002019,0.002013,0.002106,0.001942,final
 2020-01-02,DOGE,0.001954,0.002017,0.002092,0.001945,final
 2020-01-03,DOGE,0.002046,0.001954,0.002092,0.001933,final
@@ -5044,7 +5045,8 @@ date,asset,close,open,high,low,status
 2026-11-25,DOGE,0.055968,,,,final
 2026-11-26,DOGE,0.056385,,,,final
 2026-11-27,DOGE,0.057667,,,,final
-2026-11-28,DOGE,0.05679,,,,zwischenstand
+2026-11-28,DOGE,0.056697,,,,final
+2026-11-29,DOGE,0.0554,,,,zwischenstand
 2020-01-01,ETH,130.35,128.79,132.9,128.51,final
 2020-01-02,ETH,127.53,130.32,130.68,126.58,final
 2020-01-03,ETH,133.19,127.53,134.83,126.01,final
@@ -7566,7 +7568,8 @@ date,asset,close,open,high,low,status
 2026-11-25,ETH,1690.8,,,,final
 2026-11-26,ETH,1687.7,,,,final
 2026-11-27,ETH,1661.1,,,,final
-2026-11-28,ETH,1648.9,,,,zwischenstand
+2026-11-28,ETH,1646,,,,final
+2026-11-29,ETH,1606.9,,,,zwischenstand
 2020-01-02,GOLD,1536.030389,1525.010957,1538.220212,1524.157127,final
 2020-01-03,GOLD,1555.999969,1536.050479,1560.399706,1534.935477,final
 2020-01-06,GOLD,1572.79531,1567.612059,1593.910028,1567.612059,final
@@ -15342,7 +15345,8 @@ date,asset,close,open,high,low,status
 2026-11-25,SOL,70.393,,,,final
 2026-11-26,SOL,70.933,,,,final
 2026-11-27,SOL,71.58,,,,final
-2026-11-28,SOL,70.93,,,,zwischenstand
+2026-11-28,SOL,70.458,,,,final
+2026-11-29,SOL,69.2,,,,zwischenstand
 2020-01-02,SPX,3257.85,,,,final
 2020-01-03,SPX,3234.85,,,,final
 2020-01-06,SPX,3246.28,,,,final
@@ -19597,4 +19601,5 @@ date,asset,close,open,high,low,status
 2026-11-25,XRP,0.93695,,,,final
 2026-11-26,XRP,0.94291,,,,final
 2026-11-27,XRP,0.948,,,,final
-2026-11-28,XRP,0.9396,,,,zwischenstand
+2026-11-28,XRP,0.93901,,,,final
+2026-11-29,XRP,0.9159,,,,zwischenstand
