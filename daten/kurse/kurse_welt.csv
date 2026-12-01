@@ -289,6 +289,7 @@ date,asset,close,open,high,low,status
 2026-11-25,ATX,6028.9,,,,final
 2026-11-26,ATX,6105.6,,,,final
 2026-11-27,ATX,6226,,,,final
+2026-11-30,ATX,6294.22,,,,final
 2025-10-06,EBS,85.618,,,,final
 2025-10-07,EBS,84.129,,,,final
 2025-10-08,EBS,83.483,,,,final
@@ -1181,6 +1182,7 @@ date,asset,close,open,high,low,status
 2026-11-25,RBI,54.40,58.25,58.25,54.10,final
 2026-11-26,RBI,56.15,56.00,56.55,55.60,final
 2026-11-27,RBI,58.35,56.80,58.95,56.80,final
+2026-11-30,RBI,58.4,,,,final
 2025-10-06,ANDR,58.839,,,,final
 2025-10-07,ANDR,56.447,,,,final
 2025-10-08,ANDR,57.165,,,,final
@@ -2053,6 +2055,7 @@ date,asset,close,open,high,low,status
 2026-11-25,N225,57012,,,,final
 2026-11-26,N225,57499,,,,final
 2026-11-27,N225,58711,,,,final
+2026-11-30,N225,59960,,,,zwischenstand
 2025-09-24,HSI,26519,,,,final
 2025-09-25,HSI,26485,,,,final
 2025-09-26,HSI,26128,,,,final
@@ -2343,6 +2346,7 @@ date,asset,close,open,high,low,status
 2026-11-25,HSI,21966,,,,final
 2026-11-26,HSI,22227,,,,final
 2026-11-27,HSI,22695,,,,final
+2026-11-30,HSI,22859,,,,zwischenstand
 2025-09-15,SSEC,3860.5,,,,final
 2025-09-16,SSEC,3861.9,,,,final
 2025-09-17,SSEC,3876.3,,,,final
@@ -2633,6 +2637,7 @@ date,asset,close,open,high,low,status
 2026-11-25,SSEC,3476.5,,,,final
 2026-11-26,SSEC,3476.9,,,,final
 2026-11-27,SSEC,3606.5,,,,final
+2026-11-30,SSEC,3651.6,,,,zwischenstand
 2026-09-22,KOSPI,7017.91,7161.61,7171.44,6986.27,final
 2026-09-23,KOSPI,7080.92,7153.99,7153.99,7014.98,final
 2026-09-28,KOSPI,6889.74,7057.86,7065.90,6889.68,final
@@ -2944,6 +2949,7 @@ date,asset,close,open,high,low,status
 2026-11-25,NIFTY,25819,,,,final
 2026-11-26,NIFTY,25884,,,,final
 2026-11-27,NIFTY,25607,,,,final
+2026-11-30,NIFTY,25845,,,,zwischenstand
 2025-10-06,TSM,299.23,,,,final
 2025-10-07,TSM,290.95,,,,final
 2025-10-08,TSM,301.33,,,,final
@@ -3351,6 +3357,12 @@ date,asset,close,open,high,low,status
 2026-11-11,SAMSUNG,206000,197100,206500,196300,final
 2026-11-12,SAMSUNG,208000,208500,214000,206000,final
 2026-11-13,SAMSUNG,206000,214000,216000,205000,final
+2026-11-23,SAMSUNG,177500,177600,179600,171500,final
+2026-11-24,SAMSUNG,189400,193200,193700,187500,final
+2026-11-25,SAMSUNG,170700,178500,179900,170000,final
+2026-11-26,SAMSUNG,171300,172900,176700,170700,final
+2026-11-27,SAMSUNG,179100,171200,179900,169000,final
+2026-11-30,SAMSUNG,186300,182500,186800,181200,zwischenstand
 2025-09-24,TENCENT,641.03,,,,final
 2025-09-25,TENCENT,642.51,,,,final
 2025-09-26,TENCENT,636.58,,,,final
@@ -3641,6 +3653,7 @@ date,asset,close,open,high,low,status
 2026-11-25,TENCENT,337.4,,,,final
 2026-11-26,TENCENT,341,,,,final
 2026-11-27,TENCENT,352,,,,final
+2026-11-30,TENCENT,358,,,,zwischenstand
 2025-10-06,BABA,185.52,,,,final
 2025-10-07,BABA,179.68,,,,final
 2025-10-08,BABA,179.47,,,,final
@@ -3980,6 +3993,25 @@ date,asset,close,open,high,low,status
 2026-10-21,SONY,4012.00,3992.00,4025.00,3920.00,final
 2026-10-22,SONY,4081.00,3999.00,4138.00,3985.00,final
 2026-10-23,SONY,4137.00,4150.00,4198.00,4071.00,final
+2026-10-30,SONY,3958.00,4047.00,4068.00,3916.00,final
+2026-11-02,SONY,3966.00,3998.00,4006.00,3956.00,final
+2026-11-04,SONY,3933.00,3963.00,4027.00,3909.00,final
+2026-11-05,SONY,4211.00,4180.00,4274.00,4131.00,final
+2026-11-06,SONY,4142.00,4400.00,4450.00,4103.00,final
+2026-11-09,SONY,4297.00,4205.00,4320.00,4150.00,final
+2026-11-10,SONY,4237.00,4286.00,4325.00,4214.00,final
+2026-11-11,SONY,4200.00,4280.00,4340.00,4196.00,final
+2026-11-12,SONY,4281.00,4221.00,4330.00,4218.00,final
+2026-11-13,SONY,4353.00,4250.00,4359.00,4246.00,final
+2026-11-16,SONY,4320.00,4366.00,4366.00,4242.00,final
+2026-11-17,SONY,4271.00,4210.00,4322.00,4210.00,final
+2026-11-18,SONY,4241.00,4201.00,4293.00,4189.00,final
+2026-11-19,SONY,4365.00,4260.00,4387.00,4259.00,final
+2026-11-20,SONY,4312.00,4354.00,4394.00,4299.00,final
+2026-11-24,SONY,4322.00,4349.00,4427.00,4282.00,final
+2026-11-25,SONY,4513.00,4392.00,4541.00,4356.00,final
+2026-11-26,SONY,4448.00,4512.00,4563.00,4448.00,final
+2026-11-27,SONY,4413.00,4400.00,4440.00,4348.00,final
 2025-10-03,SX5E,5651.7,,,,final
 2025-10-06,SX5E,5628.7,,,,final
 2025-10-07,SX5E,5613.6,,,,final
@@ -7907,6 +7939,7 @@ date,asset,close,open,high,low,status
 2026-11-25,WTI,83.68,,,,final
 2026-11-26,WTI,84.28,,,,zwischenstand
 2026-11-27,WTI,83.08,,,,final
+2026-11-30,WTI,84.12,,,,zwischenstand
 2026-09-28,BRENT,99.78,100.00,103.33,98.26,final
 2026-09-29,BRENT,97.09,100.41,102.37,96.80,final
 2026-09-30,BRENT,98.03,95.73,99.30,95.12,final
@@ -8241,6 +8274,7 @@ date,asset,close,open,high,low,status
 2026-11-25,ERDGAS,3.269,,,,final
 2026-11-26,ERDGAS,3.638,,,,zwischenstand
 2026-11-27,ERDGAS,3.491,,,,final
+2026-11-30,ERDGAS,3.423,,,,zwischenstand
 2025-10-06,KUPFER,4.987,,,,final
 2025-10-07,KUPFER,5.048,,,,final
 2025-10-08,KUPFER,5.046,,,,final
@@ -8531,6 +8565,7 @@ date,asset,close,open,high,low,status
 2026-11-25,KUPFER,5.3325,,,,final
 2026-11-26,KUPFER,5.458,,,,zwischenstand
 2026-11-27,KUPFER,5.517,,,,final
+2026-11-30,KUPFER,5.641,,,,zwischenstand
 2026-09-28,WEIZEN,688.75,703.00,703.00,683.00,final
 2026-09-29,WEIZEN,692.75,689.50,694.00,681.50,final
 2026-09-30,WEIZEN,675.75,692.75,700.25,673.25,final
@@ -8864,7 +8899,8 @@ date,asset,close,open,high,low,status
 2026-11-26,DOT,0.67182,,,,final
 2026-11-27,DOT,0.66852,,,,final
 2026-11-28,DOT,0.64091,,,,final
-2026-11-29,DOT,0.634,,,,zwischenstand
+2026-11-29,DOT,0.631,,,,final
+2026-11-30,DOT,0.653,,,,zwischenstand
 2026-02-07,LTC,55.224,,,,final
 2026-02-08,LTC,54.545,,,,final
 2026-02-09,LTC,54.397,,,,final
@@ -9160,7 +9196,8 @@ date,asset,close,open,high,low,status
 2026-11-26,LTC,43.824,,,,final
 2026-11-27,LTC,45.099,,,,final
 2026-11-28,LTC,43.745,,,,final
-2026-11-29,LTC,44.14,,,,zwischenstand
+2026-11-29,LTC,43.71,,,,final
+2026-11-30,LTC,42.73,,,,zwischenstand
 2026-02-08,TON,1.398,,,,final
 2026-02-09,TON,1.359,,,,final
 2026-02-10,TON,1.34,,,,final
@@ -9454,7 +9491,8 @@ date,asset,close,open,high,low,status
 2026-11-26,TON,0.96,,,,final
 2026-11-27,TON,0.977,,,,final
 2026-11-28,TON,0.957,,,,final
-2026-11-29,TON,0.932,,,,zwischenstand
+2026-11-29,TON,0.98,,,,final
+2026-11-30,TON,0.967,,,,zwischenstand
 2026-09-07,TRX,0.335,,,,final
 2026-09-08,TRX,0.339,,,,final
 2026-09-09,TRX,0.339,,,,final
@@ -9832,6 +9870,7 @@ date,asset,close,open,high,low,status
 2026-11-27,SUI,0.67247,,,,final
 2026-11-28,SUI,0.6543,,,,final
 2026-11-29,SUI,0.6372,,,,zwischenstand
+2026-11-30,SUI,0.6546,,,,zwischenstand
 2026-09-08,SHIB,0.00000541,,,,final
 2026-09-09,SHIB,0.00000526,,,,final
 2026-09-10,SHIB,0.00000504,,,,final
@@ -9913,6 +9952,8 @@ date,asset,close,open,high,low,status
 2026-11-25,SHIB,0.0000036,,,,zwischenstand
 2026-11-26,SHIB,0.00000363,,,,final
 2026-11-27,SHIB,0.00000369,,,,final
+2026-11-29,SHIB,0.00000356,,,,final
+2026-11-30,SHIB,0.00000354,,,,zwischenstand
 2025-10-06,DXY,98.11,,,,final
 2025-10-07,DXY,98.58,,,,final
 2025-10-08,DXY,98.85,,,,final
@@ -10203,6 +10244,7 @@ date,asset,close,open,high,low,status
 2026-11-25,DXY,103.67,,,,final
 2026-11-26,DXY,103.79,,,,zwischenstand
 2026-11-27,DXY,104.01,,,,final
+2026-11-30,DXY,104.17,,,,zwischenstand
 2025-10-06,US10Y,4.162,,,,final
 2025-10-07,US10Y,4.127,,,,final
 2025-10-08,US10Y,4.129,,,,final
