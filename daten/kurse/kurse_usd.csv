@@ -2526,8 +2526,9 @@ date,asset,close,open,high,low,status
 2026-12-01,BTC,59622,,,,final
 2026-12-02,BTC,58868,,,,final
 2026-12-03,BTC,52761,,,,final
-2026-12-04,BTC,51826,,,,zwischenstand
-2026-12-05,BTC,44751,,,,zwischenstand
+2026-12-04,BTC,45358,,,,final
+2026-12-05,BTC,43018,,,,final
+2026-12-06,BTC,45998,,,,zwischenstand
 2020-01-01,DOGE,0.002019,0.002013,0.002106,0.001942,final
 2020-01-02,DOGE,0.001954,0.002017,0.002092,0.001945,final
 2020-01-03,DOGE,0.002046,0.001954,0.002092,0.001933,final
@@ -5057,8 +5058,9 @@ date,asset,close,open,high,low,status
 2026-12-01,DOGE,0.058706,,,,final
 2026-12-02,DOGE,0.057694,,,,final
 2026-12-03,DOGE,0.056452,,,,final
-2026-12-04,DOGE,0.05547,,,,zwischenstand
-2026-12-05,DOGE,0.04664,,,,zwischenstand
+2026-12-04,DOGE,0.046851,,,,final
+2026-12-05,DOGE,0.044501,,,,final
+2026-12-06,DOGE,0.04919,,,,zwischenstand
 2020-01-01,ETH,130.35,128.79,132.9,128.51,final
 2020-01-02,ETH,127.53,130.32,130.68,126.58,final
 2020-01-03,ETH,133.19,127.53,134.83,126.01,final
@@ -7586,8 +7588,9 @@ date,asset,close,open,high,low,status
 2026-12-01,ETH,1661.7,,,,final
 2026-12-02,ETH,1645,,,,final
 2026-12-03,ETH,1611,,,,final
-2026-12-04,ETH,1555,,,,zwischenstand
-2026-12-05,ETH,1405.6,,,,zwischenstand
+2026-12-04,ETH,1412.4,,,,final
+2026-12-05,ETH,1327.9,,,,final
+2026-12-06,ETH,1436.9,,,,zwischenstand
 2020-01-02,GOLD,1536.030389,1525.010957,1538.220212,1524.157127,final
 2020-01-03,GOLD,1555.999969,1536.050479,1560.399706,1534.935477,final
 2020-01-06,GOLD,1572.79531,1567.612059,1593.910028,1567.612059,final
@@ -15384,8 +15387,9 @@ date,asset,close,open,high,low,status
 2026-12-01,SOL,72.412,,,,final
 2026-12-02,SOL,70.443,,,,final
 2026-12-03,SOL,68.795,,,,final
-2026-12-04,SOL,67.04,,,,zwischenstand
-2026-12-05,SOL,57.68,,,,zwischenstand
+2026-12-04,SOL,57.583,,,,final
+2026-12-05,SOL,56.543,,,,final
+2026-12-06,SOL,61.55,,,,zwischenstand
 2020-01-02,SPX,3257.85,,,,final
 2020-01-03,SPX,3234.85,,,,final
 2020-01-06,SPX,3246.28,,,,final
@@ -19651,5 +19655,6 @@ date,asset,close,open,high,low,status
 2026-12-01,XRP,0.94645,,,,final
 2026-12-02,XRP,0.92611,,,,final
 2026-12-03,XRP,0.85072,,,,final
-2026-12-04,XRP,0.8372,,,,zwischenstand
-2026-12-05,XRP,0.7436,,,,zwischenstand
+2026-12-04,XRP,0.7342,,,,final
+2026-12-05,XRP,0.73637,,,,final
+2026-12-06,XRP,0.7667,,,,zwischenstand

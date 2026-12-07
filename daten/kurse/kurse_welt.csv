@@ -589,6 +589,7 @@ date,asset,close,open,high,low,status
 2026-12-01,EBS,111.4,,,,final
 2026-12-02,EBS,113.5,,,,final
 2026-12-03,EBS,109.9,,,,final
+2026-12-04,EBS,107.5,,,,final
 2025-10-06,OMV,42.547,,,,final
 2025-10-07,OMV,42.901,,,,final
 2025-10-08,OMV,41.709,,,,final
@@ -1180,6 +1181,7 @@ date,asset,close,open,high,low,status
 2026-12-01,VER,71.2,,,,final
 2026-12-02,VER,72.8,,,,final
 2026-12-03,VER,72.45,,,,final
+2026-12-04,VER,72.65,,,,final
 2026-10-28,RBI,55.80,,,,final
 2026-10-29,RBI,57.10,,,,final
 2026-10-30,RBI,56.30,,,,final
@@ -1495,6 +1497,7 @@ date,asset,close,open,high,low,status
 2026-12-01,ANDR,82.1,,,,final
 2026-12-02,ANDR,82.6,,,,final
 2026-12-03,ANDR,85.3,,,,final
+2026-12-04,ANDR,85.1,,,,final
 2025-10-06,WIE,26.421,,,,final
 2025-10-07,WIE,26.055,,,,final
 2025-10-08,WIE,26.055,,,,final
@@ -1790,6 +1793,7 @@ date,asset,close,open,high,low,status
 2026-12-01,WIE,14.98,,,,final
 2026-12-02,WIE,14.51,,,,final
 2026-12-03,WIE,14.67,,,,final
+2026-12-04,WIE,14.65,,,,final
 2025-09-18,N225,45303,,,,final
 2025-09-19,N225,45046,,,,final
 2025-09-22,N225,45494,,,,final
@@ -4804,6 +4808,7 @@ date,asset,close,open,high,low,status
 2026-12-01,SAP,189.78,,,,final
 2026-12-02,SAP,189.08,,,,final
 2026-12-03,SAP,186.02,,,,final
+2026-12-04,SAP,191.06,,,,final
 2026-08-18,LVMH,447.75,444.60,449.75,444.15,final
 2026-08-19,LVMH,456.00,447.80,457.10,446.85,final
 2026-08-20,LVMH,443.10,453.00,455.40,443.10,final
@@ -5166,6 +5171,7 @@ date,asset,close,open,high,low,status
 2026-12-01,SIE,258.55,,,,final
 2026-12-02,SIE,260.95,,,,final
 2026-12-03,SIE,269.25,,,,final
+2026-12-04,SIE,267.8,,,,final
 2025-10-07,ALV,348.27,,,,final
 2025-10-08,ALV,354.77,,,,final
 2025-10-09,ALV,352.77,,,,final
@@ -5461,6 +5467,7 @@ date,asset,close,open,high,low,status
 2026-12-01,ALV,465.6,,,,final
 2026-12-02,ALV,470,,,,final
 2026-12-03,ALV,464.2,,,,final
+2026-12-04,ALV,467.5,,,,final
 2025-10-03,NESN,71.289,,,,final
 2025-10-06,NESN,71.452,,,,final
 2025-10-07,NESN,71.568,,,,final
@@ -6822,6 +6829,7 @@ date,asset,close,open,high,low,status
 2026-12-01,BRKB,573.72,574.09,577.73,573.72,final
 2026-12-02,BRKB,575.96,569.74,578.52,567.13,final
 2026-12-03,BRKB,574.46,571.4,575,568.43,final
+2026-12-04,BRKB,581.95,581.25,585,578.37,final
 2025-10-06,JPM,303.34,,,,final
 2025-10-07,JPM,301.88,,,,final
 2025-10-08,JPM,298.29,,,,final
@@ -9038,8 +9046,9 @@ date,asset,close,open,high,low,status
 2026-12-01,DOT,0.66785,,,,final
 2026-12-02,DOT,0.65861,,,,final
 2026-12-03,DOT,0.64221,,,,final
-2026-12-04,DOT,0.6136,,,,zwischenstand
-2026-12-05,DOT,0.5072,,,,zwischenstand
+2026-12-04,DOT,0.50667,,,,final
+2026-12-05,DOT,0.50857,,,,final
+2026-12-06,DOT,0.523,,,,zwischenstand
 2026-02-07,LTC,55.224,,,,final
 2026-02-08,LTC,54.545,,,,final
 2026-02-09,LTC,54.397,,,,final
@@ -9340,8 +9349,9 @@ date,asset,close,open,high,low,status
 2026-12-01,LTC,42.812,,,,final
 2026-12-02,LTC,41.637,,,,final
 2026-12-03,LTC,40.172,,,,final
-2026-12-04,LTC,39.545,,,,zwischenstand
-2026-12-05,LTC,34.271,,,,zwischenstand
+2026-12-04,LTC,33.591,,,,final
+2026-12-05,LTC,32.198,,,,final
+2026-12-06,LTC,33.906,,,,zwischenstand
 2026-02-08,TON,1.398,,,,final
 2026-02-09,TON,1.359,,,,final
 2026-02-10,TON,1.34,,,,final
@@ -9641,7 +9651,8 @@ date,asset,close,open,high,low,status
 2026-12-02,TON,0.928,,,,final
 2026-12-03,TON,0.865,,,,final
 2026-12-04,TON,0.688,,,,final
-2026-12-05,TON,0.736,,,,zwischenstand
+2026-12-05,TON,0.773,,,,final
+2026-12-06,TON,0.796,,,,zwischenstand
 2026-09-07,TRX,0.335,,,,final
 2026-09-08,TRX,0.339,,,,final
 2026-09-09,TRX,0.339,,,,final
@@ -9728,7 +9739,9 @@ date,asset,close,open,high,low,status
 2026-12-01,TRX,0.295,,,,final
 2026-12-02,TRX,0.291,,,,final
 2026-12-03,TRX,0.28,,,,final
-2026-12-04,TRX,0.269,,,,zwischenstand
+2026-12-04,TRX,0.267,,,,final
+2026-12-05,TRX,0.255,,,,final
+2026-12-06,TRX,0.261,,,,zwischenstand
 2026-02-07,SUI,1.0057,,,,final
 2026-02-08,SUI,0.97424,,,,final
 2026-02-09,SUI,0.96181,,,,final
@@ -10028,8 +10041,9 @@ date,asset,close,open,high,low,status
 2026-12-01,SUI,0.66758,,,,final
 2026-12-02,SUI,0.65849,,,,final
 2026-12-03,SUI,0.65102,,,,final
-2026-12-04,SUI,0.6356,,,,zwischenstand
-2026-12-05,SUI,0.5636,,,,zwischenstand
+2026-12-04,SUI,0.5543,,,,final
+2026-12-05,SUI,0.56063,,,,final
+2026-12-06,SUI,0.5885,,,,zwischenstand
 2026-09-08,SHIB,0.00000541,,,,final
 2026-09-09,SHIB,0.00000526,,,,final
 2026-09-10,SHIB,0.00000504,,,,final
@@ -10117,7 +10131,9 @@ date,asset,close,open,high,low,status
 2026-12-01,SHIB,0.00000363,,,,final
 2026-12-02,SHIB,0.00000360,,,,final
 2026-12-03,SHIB,0.00000351,,,,final
-2026-12-04,SHIB,0.00000319,,,,zwischenstand
+2026-12-04,SHIB,0.00000295,,,,final
+2026-12-05,SHIB,0.00000300,,,,final
+2026-12-06,SHIB,0.00000320,,,,zwischenstand
 2025-10-06,DXY,98.11,,,,final
 2025-10-07,DXY,98.58,,,,final
 2025-10-08,DXY,98.85,,,,final
@@ -11349,3 +11365,4 @@ date,asset,close,open,high,low,status
 2026-12-01,VOE,34.28,,,,final
 2026-12-02,VOE,34,,,,final
 2026-12-03,VOE,33.7,,,,final
+2026-12-04,VOE,33.56,,,,final
