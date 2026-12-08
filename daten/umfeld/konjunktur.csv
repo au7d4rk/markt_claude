@@ -1,5 +1,5 @@
 faktor,wert,stand,quelle
-T10Y3M,0.59,2026-11-27,FRED (fred.stlouisfed.org/series/T10Y3M)
-SAHM,0.00,2026-10,FRED (fred.stlouisfed.org/series/SAHMREALTIME)
-ISM,55.5,2026-10,ISM Manufacturing PMI laut TrendForce-Bericht vom 03.11.2026
+T10Y3M,0.67,2026-12-04,FRED (fred.stlouisfed.org/series/T10Y3M)
+SAHM,-0.03,2026-11,FRED (fred.stlouisfed.org/series/SAHMREALTIME)
+ISM,55.4,2026-11,ISM Manufacturing PMI laut PR-Newswire-Bericht vom 01.12.2026 (webull.com/news/16018981710275584)
 CAPE,36.44,2026-11-20,multpl.com/shiller-pe
